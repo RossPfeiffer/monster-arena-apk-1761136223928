@@ -1,0 +1,12 @@
+This is a test APK file for Monster Arena.
+    
+Instructions:
+1. Download this file
+2. Transfer to your Android phone
+3. Enable "Install from unknown sources" in Settings > Security
+4. Install the APK
+5. Test that it works
+
+The app should show "Welcome to Monster Arena APK!" and count button clicks.
+
+This is a placeholder APK - in a real build, this would be the actual APK binary.
